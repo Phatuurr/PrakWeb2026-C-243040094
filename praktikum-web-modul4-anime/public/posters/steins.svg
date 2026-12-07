@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="100%" height="100%">
+  <rect width="400" height="280" fill="#FFD23F"/>
+  <circle cx="320" cy="60" r="90" fill="rgba(255,31,125,0.22)"/>
+  <polygon points="0,205 400,170 400,280 0,280" fill="#141414"/>
+  <rect x="120" y="50" width="160" height="115" rx="10" fill="#141414" stroke="#FFFFFF" stroke-width="4"/>
+  <text x="200" y="102" fill="#B8F227" font-family="monospace" font-weight="bold" font-size="28" text-anchor="middle">1.048596</text>
+  <text x="200" y="135" fill="#FF1F7D" font-family="monospace" font-weight="bold" font-size="13" text-anchor="middle">STEINS GATE // LAB</text>
+  <rect x="24" y="218" width="168" height="34" rx="6" fill="#6D4AFF" stroke="#FFFFFF" stroke-width="2.5"/>
+  <text x="108" y="240" fill="#FFFFFF" font-family="monospace" font-weight="bold" font-size="14" text-anchor="middle">FUTURE GADGET</text>
+  <text x="368" y="242" fill="#B8F227" font-family="monospace" font-weight="bold" font-size="16" text-anchor="end">SCI-FI</text>
+</svg>

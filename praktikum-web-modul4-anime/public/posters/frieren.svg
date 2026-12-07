@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="100%" height="100%">
+  <defs>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2" fill="rgba(20,20,20,0.12)" />
+    </pattern>
+  </defs>
+  <rect width="400" height="280" fill="#B8F227"/>
+  <rect width="400" height="280" fill="url(#dots)"/>
+  <polygon points="0,210 400,150 400,280 0,280" fill="#141414"/>
+  <circle cx="200" cy="112" r="64" fill="#FFFFFF" stroke="#141414" stroke-width="5"/>
+  <path d="M168 102 Q200 58 232 102 L242 146 L158 146 Z" fill="#6D4AFF" stroke="#141414" stroke-width="4"/>
+  <circle cx="200" cy="108" r="24" fill="#FFF7E6" stroke="#141414" stroke-width="4"/>
+  <circle cx="192" cy="108" r="3.5" fill="#141414"/>
+  <circle cx="208" cy="108" r="3.5" fill="#141414"/>
+  <rect x="24" y="220" width="160" height="34" rx="6" fill="#FF1F7D" stroke="#FFFFFF" stroke-width="2.5"/>
+  <text x="104" y="242" fill="#FFFFFF" font-family="monospace" font-weight="bold" font-size="14" text-anchor="middle">FRIEREN // ELF</text>
+  <text x="368" y="244" fill="#B8F227" font-family="monospace" font-weight="bold" font-size="16" text-anchor="end">FANTASI</text>
+</svg>
